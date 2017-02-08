@@ -1,4 +1,5 @@
 Welcome to the BAG_to_CSV wiki!
+<pre>
 <?xml version="1.0" encoding="ISO-8859-1"?><!-- het schema voor de BAG staat op http://www.kadaster.nl/web/show?id=150593 --><!-- ik heb veel ruzie met de laatste slash in bag_LVC, vandaar dat ik een nieuwe namespace bag: heb geïntroduceerd -->
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:php="http://php.net/xsl"
 	xmlns:xb="http://www.kadaster.nl/schemas/bag-verstrekkingen/extract-deelbestand-lvc/v20090901"
@@ -224,3 +225,4 @@ Welcome to the BAG_to_CSV wiki!
 <xsl:template match="bag_LVC:gebruiksdoelVerblijfsobject"><xsl:value-of select="."/><xsl:apply-templates select="../bag_LVC:gebruiksdoelVerblijfsobject[position()+1]"/><xsl:if test="position()!=last()">, </xsl:if></xsl:template>
 <xsl:template match="bag_LVC:gerelateerdPand/bag_LVC:identificatie"><xsl:value-of select="."/><xsl:apply-templates select="../../bag_LVC:gerelateerdPand[position()+1]/bag_LVC:identificatie"/><xsl:if test="position()!=last()">, </xsl:if></xsl:template>
 </xsl:stylesheet>
+</pre>
